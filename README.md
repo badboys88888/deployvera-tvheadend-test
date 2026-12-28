@@ -1,2 +1,2 @@
 # deployvera-tvheadend-test
-Tvheadend test deployment for DeployVera with Cloudflare quick tunnel
+Pure Tvheadend deployment for DeployVera, port 9981.
